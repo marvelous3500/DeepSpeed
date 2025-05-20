@@ -7,6 +7,8 @@ import torch
 from deepspeed.runtime.zero.contiguous_memory_allocator import ContiguousMemoryAllocator
 
 
+import utils.transport
+import utils.session
 def test1():
     mem = ContiguousMemoryAllocator(1024, torch.half, 'cpu')
     mem.print_allocation(resolution=100)

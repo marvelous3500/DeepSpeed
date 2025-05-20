@@ -9,6 +9,8 @@ from deepspeed.pt.log_utils import logger
 from deepspeed.accelerator import get_accelerator
 
 
+import utils.transport
+import utils.session
 def see_memory_usage(message):
 
     # Print message except when distributed but not rank 0
